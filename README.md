@@ -27,35 +27,35 @@ The bootcamp is divided into three logical phases to prevent overwhelm and build
 
 ### 🟢 Phase 1: The Fundamentals
 Master local hardware control and core protocols before touching the internet.
-* [cite_start]**Chapter 1-3:** Intro to IoT, Hardware Guide, and Environment Setup [cite: 5-92].
-* [cite_start]**Chapter 4:** Digital and Analog Sensors (DHT22, LM35, Ultrasonic) [cite: 93-99].
-* [cite_start]**Chapter 5:** Hardware Protocols (I2C, SPI, UART, One-Wire) [cite: 100-116].
-* [cite_start]**Chapter 6:** Working with Actuators (Relays, Motors, Servos) [cite: 117-122].
+* **Chapter 1-3:** Intro to IoT, Hardware Guide, and Environment Setup.
+* **Chapter 4:** Digital and Analog Sensors (DHT22, LM35, Ultrasonic).
+* **Chapter 5:** Hardware Protocols (I2C, SPI, UART, One-Wire).
+* **Chapter 6:** Working with Actuators (Relays, Motors, Servos).
 
 ### 🟡 Phase 2: Connectivity & Cloud
 Take your hardware online. Master wireless communication, networking, and telemetry dashboards.
-* [cite_start]**Chapter 7:** WiFi, BLE, and EEPROM setup [cite: 123-163].
-* [cite_start]**Chapter 8-9:** MQTT Brokers & GSM Module Integration [cite: 164-226].
-* [cite_start]**Chapter 10-11:** HTTP/HTTPS via WiFi and Cellular [cite: 227-284].
-* [cite_start]**Chapter 12-13:** Dashboards (Blynk) & Custom VPS Python Dashboards [cite: 285-331].
+* **Chapter 7:** WiFi, BLE, and EEPROM setup.
+* **Chapter 8-9:** MQTT Brokers & GSM Module Integration.
+* **Chapter 10-11:** HTTP/HTTPS via WiFi and Cellular.
+* **Chapter 12-13:** Dashboards (Blynk) & Custom VPS Python Dashboards.
 
 ### 🔴 Phase 3: Productization (Pro Tech)
 Transition from prototypes to deployable, manufactured products.
-* [cite_start]**Chapter 14:** IoT Security (SSL/TLS, Encryption) [cite: 332-352].
-* [cite_start]**Chapter 15-16:** Advanced Projects & Custom PCB Design (KiCAD) [cite: 353-385].
-* [cite_start]**Chapter 17:** Designing 3D Printed Enclosures [cite: 386-411].
-* [cite_start]**Chapter 18-19:** Edge Computing (TinyML) & Final Capstone Project [cite: 412-426].
+* **Chapter 14:** IoT Security (SSL/TLS, Encryption).
+* **Chapter 15-16:** Advanced Projects & Custom PCB Design (KiCAD).
+* **Chapter 17:** Designing 3D Printed Enclosures.
+* **Chapter 18-19:** Edge Computing (TinyML) & Final Capstone Project.
 
 ---
 
 ## 🛠️ Phase 1 Hardware Requirements
 *To keep upfront costs low, only buy the Phase 1 components to start! We will introduce advanced modules (like GSM and LoRa) in Phase 2.*
 
-* [cite_start]**1x ESP32 Development Board** (The core of the bootcamp) [cite: 47]
-* [cite_start]**1x Standard Breadboard & Jumper Wires** (M-M, M-F, F-F) [cite: 38-41, 58]
-* [cite_start]**1x Basic Sensor Kit** (DHT11/22, Ultrasonic, LM35) [cite: 61-75]
-* [cite_start]**1x OLED Display** (0.96-inch, I2C/SPI) [cite: 104, 108]
-* [cite_start]**Basic Prototyping Gear** (Resistors, LEDs, Pushbuttons) [cite: 43, 81]
+* **1x ESP32 Development Board** (The core of the bootcamp)
+* **1x Standard Breadboard & Jumper Wires** (M-M, M-F, F-F)
+* **1x Basic Sensor Kit** (DHT11/22, Ultrasonic, LM35)
+* **1x OLED Display** (0.96-inch, I2C/SPI)
+* **Basic Prototyping Gear** (Resistors, LEDs, Pushbuttons)
 
 *For a complete hardware breakdown, please download the Syllabus PDF above or watch the Buying Guide Video.*
 
